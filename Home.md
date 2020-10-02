@@ -11,6 +11,8 @@ This Hugo theme is based on the Typographical theme for Jekyll as well as the Ta
 
 Go on into the full documentation to learn more about how to configure the theme to your needs. (More like how I have configured it to mine. LOL.)
 
+---
+
 A post with emphasis on the title, drop-cap and first line in small-caps to ease into the paragraph. Custom FontAwesome icons in the top bar, configurable within config.toml.
 
 ![A post with emphasis on the title, drop-cap and first line in small-caps to ease into the paragraph. Custom FontAwesome icons in the top bar, configurable within config.toml.](https://s3.ap-south-1.amazonaws.com/blogimages.ramiyer.me/2020/Screenshot_2020-10-02-Hello-Hugo.png)
