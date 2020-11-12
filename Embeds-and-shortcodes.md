@@ -36,6 +36,10 @@ If you would like to start the video at the beginning and end it at a specific t
 {{< youtube myYouTubeVidID 0 42 >}}
 ```
 
+## Instagram embed
+
+On October 24, Facebook pulled the plug on what it calls the "legacy" API, which meant that you can no more embed Instagram posts using the built-in short code. You would need to create a Facebook app and use the oEmbed capability to embed Instagram posts.
+
 ## Spotify embed
 
 The Spotify embed is simple. This is designed to use with podcast episodes, if you are into podcasting and your podcast is available on Spotify. Use the episode ID as the argument to the shortcode:
