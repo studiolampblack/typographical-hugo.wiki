@@ -1,6 +1,6 @@
 # Theme customisation
 
-Typographical works right out of the box with great user experience. If for some reason you would like to customise it a little further, you can do that as well.
+Typographical works right out of the box with great user experience. But if for some reason you would like to customise it a little further, you can do that as well.
 
 ## Fonts
 
