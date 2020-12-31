@@ -100,7 +100,7 @@ By default the post list does not show the read time with the summary. You may c
 
 ```toml
 [params]
-  displayReadTime
+  displayReadTime = true
 ```
 
 ## Copyright customisation
