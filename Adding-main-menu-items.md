@@ -41,3 +41,5 @@ pre = "<i class='fas fa-info'></i>"
 If you do not specify the `pre` parameter, the title would be used instead, in the menu.
 
 The `weight` parameter, as usual, decides the sequence of the menu items.
+
+Also, this theme uses the free variant of FontAwesome.

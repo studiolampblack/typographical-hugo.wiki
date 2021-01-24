@@ -44,15 +44,64 @@ On October 24, Facebook pulled the plug on what it calls the "legacy" API, whic
 
 The Spotify embed is simple. This is designed to use with podcast episodes, if you are into podcasting and your podcast is available on Spotify. Use the episode ID as the argument to the shortcode:
 
-```
-spotify 1aIKOuo9dleSDqR4mnf4uJ
+```markdown
+{{< spotify 1aIKOuo9dleSDqR4mnf4uJ >}}
 ```
 
 Another way to use the Spotify shortcode is specify the episode ID in the frontmatter (YAML follows):
 
-```
+```yaml
 title: My new blog post
-spotify: 1aIKOuo9dleSDqR4mnf4uJ
+episode:
+  spotify: 1aIKOuo9dleSDqR4mnf4uJ
+```
+
+## Apple Podcasts embed
+
+If you would like to give your readers to listen to a podcast episode on Apple instead, use the `apple` embed, same as how you would use Spotify:
+
+```markdown
+{{< apple 10039018387488729 >}}
+```
+
+```yaml
+title: My new blog post
+episode:
+  apple: 10039018387488729
+```
+
+The series of numbers is the episode ID, which you can get from the browser address bar---this is the string that follows `?i=` in the URL.
+
+You will also need to set up your country (by default, the podcast embed will use `us`) and your `ApplePodcastsId` in your site config. This is the string after `/podcast/`,and before `?i=` in the episode URL.
+
+```toml
+[params]
+  applePodcastsId = "010938017739013093"
+  countryCode = "in"
+```
+
+## Podcast buttons
+
+If you have your podcast on Google, Apple and Spotify, and would like to give the readers a button instead of the embed, this theme has you covered. Configure your Apple Podcasts parameters as above to be able to use the Apple Podcasts button, and Google Podcasts parameters as below to use the Google Podcasts button:
+
+```toml
+googlePodcastsId = aijdp0183ap68x9874abcblabla
+```
+
+Next, add the episode IDs to your post frontmatter:
+
+```yaml
+title: My new blog post
+episode:
+  apple: 10039018387488729
+  spotify: 1aIKOuo9dleSDqR4mnf4uJ
+  google: 1aIKOuo9dleabiidhc2793cls7SDqR4mnf4uJ
+```
+
+Add add the buttons using a shortcode wherever you like within the post:
+
+```markdown
+{{< podcast >}}
 ```
 
 ## Table of contents
@@ -104,3 +153,39 @@ U{{< smallcaps NICEF >}}
 ```
 
 A use case for this is when a sentence begins with an acronym.
+
+## EthicalAds
+
+EthicalAds is a privacy-friendly, non-tracking advertising platform by ReadTheDocs. This theme supports adding EthicalAds advertisements.
+
+To enable it, you would need to create an item under `params` in your site config. The first argument needed is the PublisherId. You would need to get your Publisher ID from EthicalAds.
+
+The next parameter is the class. This site uses `flat horizontal` by default. If you would like to change this site-wide, use one of the classes from the [official documentation](https://ethical-ad-client.readthedocs.io/en/latest/#themes).
+
+The theme does not automatically add ads in posts, but implements it using a shortcode.
+
+To add a theme, call it using:
+
+```markdown
+{{< ethicalAds >}}
+```
+
+By default, this will show a text ad. You can add the type as a parameter if you would like. For example, to show an ad of type `image`, use:
+
+```markdown
+{{< ethicalAds image >}}
+```
+
+You can also optionally add an ad ID. This would be the second parameter (which means that the first parameter is mandatory, if you would like to change the ID) when calling the shortcode. It defaults to `post-ad`.
+
+The tags you use for the post would be the keywords used to pass context to the ad. Ensure you add the right keywords.
+
+## Mastodon
+
+You can verify your site with Mastodon by passing in the Mastodon parameters in your site config:
+
+```toml
+[params.mastodon]
+  server: mastodon.online
+  username: myprecious79876
+```
