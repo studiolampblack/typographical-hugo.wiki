@@ -163,7 +163,11 @@ The theme supports showing side notes. These notes appear in the margin on large
 Here is the syntax for side notes:
 
 ```
-{{< sidenote "abcdef" >}}Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean dignissim, mi vitae cursus condimentum, enim tellus congue lacus, vitae malesuada elit velit in mauris.{{< /sidenote >}}
+{{< sidenote "abcdef" >}}
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    Aenean dignissim, mi vitae cursus condimentum, enim tellus
+    congue lacus, vitae malesuada elit velit in mauris.
+{{< /sidenote >}}
 ```
 
 The name (in quotes) can be anything; each side note should have a unique name within the document. This mainly helps the folding and unfolding CSS on small screens.
