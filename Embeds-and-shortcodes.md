@@ -128,7 +128,9 @@ The Markdown parser that Hugo uses, removes HTML tags from the content. If you w
 
 The general convention in typography is to use small-caps for all-caps words longer than three characters. Like UNICEF. When reading, using small-caps for such words makes the reading experience smoother.
 
-Typographical uses real small-caps included in the beautiful Alegreya font. For single-word small-caps, use:
+Typographical uses real small-caps included in the beautiful Alegreya font.
+
+The theme _automatically_ selects all occurrences of three or more consecutive uppercase letters and shows them in small-caps. But in some cases, you might want to explicitly set this up. For single-word small-caps, use:
 
 ```
 {{< smallcaps UNICEF >}}
@@ -153,6 +155,18 @@ U{{< smallcaps NICEF >}}
 ```
 
 A use case for this is when a sentence begins with an acronym.
+
+## Sidenotes
+
+The theme supports showing side notes. These notes appear in the margin on large screens and as folded blocks on small screens. The side notes are numbered.
+
+Here is the syntax for side notes:
+
+```
+{{< sidenote "abcdef" >}}Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean dignissim, mi vitae cursus condimentum, enim tellus congue lacus, vitae malesuada elit velit in mauris.{{< /sidenote >}}
+```
+
+The name (in quotes) can be anything; each side note should have a unique name within the document. This mainly helps the folding and unfolding CSS on small screens.
 
 ## EthicalAds
 
